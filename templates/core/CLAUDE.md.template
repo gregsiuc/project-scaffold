@@ -1,0 +1,105 @@
+# {{PROJECT_NAME}}
+
+## Architecture Overview
+
+<!-- Describe your system architecture here -->
+<!-- Include diagrams or references to design docs if available -->
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| **Frontend** | <!-- e.g., React, Vue, Angular --> |
+| **Backend** | <!-- e.g., Node.js, Python, Go --> |
+| **Database** | <!-- e.g., PostgreSQL, MongoDB --> |
+| **Infrastructure** | <!-- e.g., AWS, Vercel, Docker --> |
+
+---
+
+## Development Rules
+
+### General
+- Keep code modular and well-organized
+- Write tests for critical functionality
+- Document public interfaces
+
+### Frontend (if applicable)
+- Always use `/frontend-design` skill for UI work
+- Keep components small and focused
+
+### Task Management
+- Keep `PUNCH_LIST.md` up to date
+- Update after discussing, completing, or changing scope of features
+
+### Imports
+@.claude/rules/code-style.md
+@.claude/rules/testing.md
+@.claude/rules/security.md
+@.claude/rules/commits.md
+
+---
+
+## Common Commands
+
+```bash
+# Development
+npm run dev
+
+# Build
+npm run build
+
+# Test
+npm run test
+
+# Lint
+npm run lint
+```
+
+---
+
+## File Structure
+
+```
+{{PROJECT_NAME}}/
+├── src/                # Source code
+├── tests/              # Test files
+├── docs/               # Documentation
+├── scripts/            # Utility scripts
+└── config/             # Configuration
+```
+
+---
+
+## Environment Variables
+
+Required environment variables:
+
+```env
+# API Keys
+API_KEY=
+
+# Database
+DATABASE_URL=
+
+# Other
+NODE_ENV=development
+```
+
+See `.env.example` for full list.
+
+---
+
+## Setup Instructions
+
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Copy `.env.example` to `.env` and fill in values
+4. Run development server: `npm run dev`
+
+---
+
+## Notes
+
+<!-- Add any project-specific notes, gotchas, or important information here -->

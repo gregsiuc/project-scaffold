@@ -1,0 +1,88 @@
+# {{PROJECT_NAME}} - Punch List
+
+**Last Updated:** <!-- Date -->
+**Go-Live Readiness:** ~0%
+
+---
+
+## Critical Blockers (P0)
+
+| Task | Status | File | Notes |
+|------|--------|------|-------|
+| <!-- Task description --> | ❌ | <!-- file path --> | <!-- notes --> |
+
+---
+
+## High Priority (P1)
+
+| Task | Status | File | Notes |
+|------|--------|------|-------|
+| <!-- Task description --> | ❌ | <!-- file path --> | <!-- notes --> |
+
+---
+
+## Medium Priority (P2)
+
+| Task | Status | File | Notes |
+|------|--------|------|-------|
+| <!-- Task description --> | ❌ | <!-- file path --> | <!-- notes --> |
+
+---
+
+## Low Priority (P3)
+
+| Task | Status | File | Notes |
+|------|--------|------|-------|
+| <!-- Task description --> | ❌ | <!-- file path --> | <!-- notes --> |
+
+---
+
+## Completed
+
+| Task | Completed Date | Notes |
+|------|----------------|-------|
+| <!-- Task description --> | <!-- Date --> | <!-- notes --> |
+
+---
+
+## Phase Plan
+
+### Phase 1: Foundation
+- [ ] Set up project structure
+- [ ] Configure development environment
+- [ ] Implement core functionality
+
+### Phase 2: Features
+- [ ] Feature A
+- [ ] Feature B
+- [ ] Feature C
+
+### Phase 3: Polish
+- [ ] Testing
+- [ ] Documentation
+- [ ] Performance optimization
+
+### Phase 4: Launch
+- [ ] Final review
+- [ ] Deploy to production
+- [ ] Monitor and iterate
+
+---
+
+## Key Files Reference
+
+```
+src/
+├── <!-- key file 1 -->
+├── <!-- key file 2 -->
+└── <!-- key file 3 -->
+```
+
+---
+
+## Status Legend
+
+- ❌ Not started
+- 🔄 In progress
+- ⚠️ Blocked / Needs attention
+- ✅ Complete

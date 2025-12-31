@@ -1,0 +1,126 @@
+# {{PROJECT_NAME}}
+
+## Architecture Overview
+
+React frontend application built with modern best practices.
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| **Framework** | React 18+ |
+| **Build Tool** | Vite |
+| **Styling** | TailwindCSS |
+| **State** | React hooks / Context API |
+| **Routing** | React Router |
+| **Testing** | Vitest + React Testing Library |
+
+---
+
+## Development Rules
+
+### Frontend Design
+- **ALWAYS use `/frontend-design` skill** when creating or modifying UI components
+- Follow the design system for consistent aesthetics
+- Mobile-first responsive design
+
+### Components
+- Use functional components with hooks
+- Keep components small and focused
+- Extract reusable logic into custom hooks
+- Colocate related files (component, styles, tests)
+
+### State Management
+- Use local state for UI-only state
+- Use Context for cross-cutting concerns
+- Avoid prop drilling more than 2-3 levels
+
+### Task Management
+- Keep `PUNCH_LIST.md` up to date
+- Update after discussing, completing, or changing scope of features
+
+### Imports
+@.claude/rules/code-style.md
+@.claude/rules/testing.md
+@.claude/rules/security.md
+@.claude/rules/commits.md
+
+---
+
+## Common Commands
+
+```bash
+# Development
+npm run dev           # Start dev server (Vite)
+
+# Build
+npm run build         # Production build
+npm run preview       # Preview production build
+
+# Testing
+npm run test          # Run tests
+npm run test:watch    # Watch mode
+npm run test:coverage # Coverage report
+
+# Linting
+npm run lint          # ESLint
+npm run lint:fix      # Auto-fix issues
+```
+
+---
+
+## File Structure
+
+```
+{{PROJECT_NAME}}/
+├── src/
+│   ├── components/     # Reusable UI components
+│   │   └── Button/
+│   │       ├── Button.jsx
+│   │       ├── Button.test.jsx
+│   │       └── index.js
+│   ├── pages/          # Page-level components
+│   ├── hooks/          # Custom React hooks
+│   ├── contexts/       # React Context providers
+│   ├── utils/          # Utility functions
+│   ├── styles/         # Global styles
+│   ├── assets/         # Static assets
+│   ├── App.jsx         # Root component
+│   └── main.jsx        # Entry point
+├── public/             # Static files
+├── tests/              # E2E tests
+└── index.html          # HTML template
+```
+
+---
+
+## Environment Variables
+
+```env
+# API
+VITE_API_URL=http://localhost:3000
+
+# Feature Flags
+VITE_ENABLE_ANALYTICS=false
+
+# Third-party Services
+VITE_SENTRY_DSN=
+```
+
+---
+
+## Setup Instructions
+
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Copy `.env.example` to `.env`
+4. Start development server: `npm run dev`
+5. Open http://localhost:5173
+
+---
+
+## Notes
+
+<!-- Add React-specific notes, patterns, or conventions here -->

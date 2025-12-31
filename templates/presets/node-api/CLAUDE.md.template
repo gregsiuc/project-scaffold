@@ -1,0 +1,164 @@
+# {{PROJECT_NAME}}
+
+## Architecture Overview
+
+Node.js REST API built with modern best practices.
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| **Runtime** | Node.js 18+ |
+| **Framework** | Express / Fastify |
+| **Database** | PostgreSQL |
+| **ORM** | Prisma / Drizzle |
+| **Validation** | Zod |
+| **Testing** | Vitest / Jest |
+
+---
+
+## Development Rules
+
+### API Design
+- Follow REST conventions
+- Use consistent response formats
+- Version your API (e.g., `/api/v1/`)
+- Document endpoints with OpenAPI/Swagger
+
+### Code Organization
+- Separate routes, controllers, and services
+- Keep business logic in services
+- Use middleware for cross-cutting concerns
+- Validate all input at the boundary
+
+### Security
+- Never expose internal errors to clients
+- Validate and sanitize all input
+- Use parameterized queries
+- Implement rate limiting
+
+### Task Management
+- Keep `PUNCH_LIST.md` up to date
+- Update after discussing, completing, or changing scope of features
+
+### Imports
+@.claude/rules/code-style.md
+@.claude/rules/testing.md
+@.claude/rules/security.md
+@.claude/rules/commits.md
+
+---
+
+## Common Commands
+
+```bash
+# Development
+npm run dev           # Start with hot reload
+
+# Production
+npm run build         # Build for production
+npm run start         # Start production server
+
+# Database
+npm run db:migrate    # Run migrations
+npm run db:seed       # Seed database
+npm run db:studio     # Open Prisma Studio
+
+# Testing
+npm run test          # Run tests
+npm run test:watch    # Watch mode
+npm run test:coverage # Coverage report
+
+# Linting
+npm run lint          # ESLint
+npm run lint:fix      # Auto-fix issues
+```
+
+---
+
+## File Structure
+
+```
+{{PROJECT_NAME}}/
+├── src/
+│   ├── routes/         # Route definitions
+│   │   ├── users.js
+│   │   └── index.js
+│   ├── controllers/    # Request handlers
+│   ├── services/       # Business logic
+│   ├── models/         # Database models
+│   ├── middleware/     # Express middleware
+│   │   ├── auth.js
+│   │   ├── validate.js
+│   │   └── errorHandler.js
+│   ├── utils/          # Utility functions
+│   ├── config/         # Configuration
+│   ├── types/          # TypeScript types
+│   └── app.js          # Express app setup
+├── prisma/
+│   ├── schema.prisma   # Database schema
+│   └── migrations/     # Migration files
+├── tests/              # Test files
+└── scripts/            # Utility scripts
+```
+
+---
+
+## API Response Format
+
+```json
+// Success
+{
+  "success": true,
+  "data": { ... }
+}
+
+// Error
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": [ ... ]
+  }
+}
+```
+
+---
+
+## Environment Variables
+
+```env
+# Server
+PORT=3000
+NODE_ENV=development
+
+# Database
+DATABASE_URL=postgresql://user:pass@localhost:5432/db
+
+# Auth
+JWT_SECRET=your-secret-key
+JWT_EXPIRES_IN=7d
+
+# External Services
+REDIS_URL=
+```
+
+---
+
+## Setup Instructions
+
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Copy `.env.example` to `.env`
+4. Set up database: `npm run db:migrate`
+5. Seed database (optional): `npm run db:seed`
+6. Start server: `npm run dev`
+
+---
+
+## Notes
+
+<!-- Add API-specific notes, conventions, or gotchas here -->
